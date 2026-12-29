@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 Hi, I'm Pablo Pavón
 
-<!--
-**pablopavon23/pablopavon23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Full Stack Developer | Technology Enthusiast**
 
-Here are some ideas to get you started:
+I'm a software engineer passionate about building software, exploring new technologies and turning ideas into practical solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My professional background is focused on microservices, distributed systems and modern web applications, but my curiosity goes far beyond my daily work.
+
+I enjoy understanding how things work, experimenting with new approaches and developing personal projects that combine technology, data and real-world problems.
+
+## 🛠️ Tech Stack
+
+- **Backend:** Java, Microservices, REST APIs
+- **Frontend:** Angular, React, TypeScript
+- **Databases:** SQL, Relational Databases
+- **DevOps:** Docker, Kubernetes, Jenkins, CI/CD
+- **Cloud:** AWS, CodePipeline, CodeBuild
+- **Exploring:** Python, AI Agents, LLMs, RAG and Data Engineering
+
+## 🚀 Beyond my daily work
+
+I enjoy exploring different domains through personal software projects:
+
+- 🌱 **AgriTech:** agricultural intelligence and weather data analysis.
+- 📊 **Data Analytics:** business intelligence and public data exploration.
+- 💰 **Finance & Economics:** investment analysis and economic simulation tools.
+- 🤖 **Artificial Intelligence:** AI-assisted development, agents and intelligent automation.
+
+## 📚 Currently interested in
+
+- Software architecture and scalable systems.
+- Cloud-native applications.
+- AI-powered software development.
+- Data-driven decision-making.
+- Building useful and sustainable digital products.
+
+## 💡 My approach
+
+I believe technology is not an end in itself, but a tool to understand problems, explore opportunities and build meaningful solutions.
+
+Always learning. Always building. Always curious.
